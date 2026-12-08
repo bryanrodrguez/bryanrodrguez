@@ -17,11 +17,9 @@ Desarrollo software de gestión empresarial sobre **Odoo 17 Enterprise** (con fo
 - **Backend y ERP:** Python, Odoo 17 Enterprise, XML, JavaScript / OWL
 - **Apple / macOS:** Swift 6, SwiftUI, AppKit, ScreenCaptureKit, Apple Vision, Accelerate, CryptoKit
 - **Herramientas:** Git, Swift Package Manager, Swift Testing
-<!-- Completar si deseas agregar bases de datos, frameworks web o infraestructura que uses en producción -->
-
 ---
 
-### Experiencia en ERP (código propietario)
+### Experiencia en ERP
 Autor y coautor de funcionalidades en uso sobre Odoo 17 Enterprise con localización chilena:
 - Ciclo comercial en CRM (propuestas, contratos marco y adjudicación).
 - Finanzas y control de proyectos (estados de pago, NOC, proyecciones financieras y de horas hombre).
@@ -35,15 +33,9 @@ Autor y coautor de funcionalidades en uso sobre Odoo 17 Enterprise con localizac
 #### 1. TFT Co-Pilot (macOS)
 Overlay nativo para macOS 14+ orientado a Teamfight Tactics. Lee el estado visible de la partida mediante captura de pantalla y OCR local (sin leer memoria ni inyectar eventos), recomienda composiciones e ítems en tiempo real y verifica paquetes de datos con Ed25519 y SHA-256.
 - **Stack:** Swift 6, SwiftUI, AppKit, ScreenCaptureKit, Apple Vision, Accelerate, CryptoKit, Python.
-- **Estado:** Beta 0.3 · [Repositorio](#) <!-- reemplazar con URL al publicar -->
-
-#### 2. Plataforma de consulta de contraindicaciones de medicamentos
-Aplicación para consultar contraindicaciones entre medicamentos.
-- **Stack:** `[Por completar]`
-- **Estado:** `[Por completar]` · `[Enlace si es público]`
-
+- **Estado:** Beta 0.3
 ---
 
 ### Contacto
 - **Ubicación:** Santiago, Chile
-- **
+- **https://www.linkedin.com/in/bryanrodriguez1509**
