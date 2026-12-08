@@ -1,7 +1,7 @@
 # Bryan Rodríguez
 
 Ingeniero en Computación e Informática · Desarrollador Full Stack & Odoo ERP  
-Santiago, Chile
+Santiago, Chile · [English version](README.en.md)
 
 Desarrollo software empresarial sobre **Odoo 17 Enterprise** (Python, PostgreSQL, JavaScript/OWL) enfocado en operación comercial, finanzas de proyectos, contabilidad y localización chilena. También construyo integraciones, automatizaciones y aplicaciones nativas en **macOS (Swift)**.
 
@@ -36,7 +36,7 @@ Desarrollo software empresarial sobre **Odoo 17 Enterprise** (Python, PostgreSQL
 #### TFT Co-Pilot (macOS)
 Overlay nativo para macOS 14+ orientado a Teamfight Tactics. Lee el estado visible de la partida mediante captura de pantalla y OCR local (sin lectura de memoria ni inyección de eventos), calcula recomendaciones de composiciones e ítems en memoria y verifica paquetes de datos con Ed25519 y SHA-256.
 - **Stack:** Swift 6, SwiftUI, AppKit, ScreenCaptureKit, Apple Vision, Accelerate, CryptoKit, Python
-- **Estado:** Beta 0.3 · 93 tests unitarios con Swift Testing · [Repositorio](#) <!-- actualizar al publicar -->
+- **Estado:** Beta 0.3 · 93 tests unitarios con Swift Testing · [Repositorio](https://github.com/bryanrodrguez/tft-copilot-macos)
 
 ---
 
@@ -48,5 +48,5 @@ Overlay nativo para macOS 14+ orientado a Teamfight Tactics. Lee el estado visib
 
 ### Contacto
 - **LinkedIn:** [linkedin.com/in/bryanrodriguez1509](https://www.linkedin.com/in/bryanrodriguez1509/)
-- **Correo:** bryan001509@gmail.com
+- **Correo:** b.rodrguezsuazo@gmail.com
 - **Ubicación:** Santiago, Chile
